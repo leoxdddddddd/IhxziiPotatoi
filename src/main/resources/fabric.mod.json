@@ -1,0 +1,3 @@
+{"schemaVersion":1,"id":"mihack","version":"1.0","name":"PotatoCh3at Client","environment":"client",
+"entrypoints":{"client":["mh.Main"]},"mixins":["mihack.mixins.json"],
+"depends":{"minecraft":"1.20.1","fabric-api":"*"}}
